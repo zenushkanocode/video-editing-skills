@@ -1,0 +1,1 @@
+Sound palette for the anushka-style look (see references/sound.md "Installed" for the names it maps). The audio files are not included in this repo: drop your own sounds here with the names from sound.md. anushka_look.py prefers files in this folder and falls back to the video-edit template sounds when one is missing.

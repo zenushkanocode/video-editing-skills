@@ -1,0 +1,36 @@
+{
+  "out": "test_all_fx.mp4",
+  "grade": "warm_film",
+  "caption": {"text": "POV: you learned masking", "font": "serif", "size": 46, "y": 0.13, "color": "#ffffff"},
+  "shots": [
+    {"src": "a.mp4", "in": 0, "dur": 1.4, "fx": [
+      {"type": "punch", "from": 1.0, "to": 1.1},
+      {"type": "pip", "src": "b.mp4", "in": 0.5, "t0": 0.15, "t1": 1.4, "x": 0.06, "y": 0.22, "w": 0.4}
+    ]},
+    {"src": "b.mp4", "in": 0.4, "dur": 1.1},
+    {"src": "a.mp4", "in": 1.4, "dur": 1.3, "fx": [
+      {"type": "text_behind", "text": "NEW DELHI", "font": "wide", "size": 150, "stretch": 1.25, "y": "auto",
+       "color": "#ff2b2b", "anim": "type", "in": 0.45, "t0": 0.05, "t1": 1.3}
+    ]},
+    {"src": "c.mp4", "in": 0, "dur": 1.3},
+    {"src": "e.mp4", "in": 0, "dur": 1.3},
+    {"src": "d.mp4", "in": 0, "dur": 1.6, "fx": [
+      {"type": "silhouette", "t0": 0.0, "hold": 0.4, "fade": 0.3, "color": "#f4e6d4"},
+      {"type": "echo", "lags": [5, 10, 15], "opacity": 0.4, "t0": 0.7}
+    ]},
+    {"src": "b.mp4", "in": 1.5, "dur": 1.1},
+    {"src": "c.mp4", "in": 1.6, "dur": 1.1},
+    {"src": "e.mp4", "in": 1.5, "dur": 1.2, "fx": [{"type": "text", "text": "the end", "font": "serif", "size": 90, "y": 0.5, "anim": "rise", "t0": 0.3, "t1": 1.2}]}
+  ],
+  "transitions": {
+    "0": {"type": "rect_reveal", "dur": 0.5},
+    "1": {"type": "leak", "dur": 0.4},
+    "2": {"type": "matte_cut", "dur": 0.55, "from": "right"},
+    "3": {"type": "bg_swap", "dur": 0.6, "exit": "left"},
+    "4": {"type": "through_subject", "dur": 0.55},
+    "5": {"type": "panels", "dur": 0.55, "n": 3},
+    "6": {"type": "shape_reveal", "dur": 0.55, "box": [0.25, 0.3, 0.5, 0.25]},
+    "7": {"type": "whip", "dur": 0.3, "dir": "left"}
+  },
+  "leaks": [{"at": 7.6, "dur": 0.5, "opacity": 0.7}]
+}

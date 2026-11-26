@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+config.json
+.platform.json
+.venv/
+skills/anushka-style/scripts/gaze
+skills/anushka-style/assets/sfx/*.mp3
+skills/anushka-style/assets/sfx/*.wav
+skills/anushka-style/assets/sfx/*.m4a
+skills/anushka-style/assets/fonts/*.otf
+skills/anushka-style/assets/fonts/*.ttf
